@@ -1,0 +1,9 @@
+[project]
+name = "rvennam-dice-agent"
+version = "0.1"
+description = "rvennam-dice-agent agent"
+readme = "README.md"
+dependencies = [
+  "google-adk>=1.8.0",
+]
+

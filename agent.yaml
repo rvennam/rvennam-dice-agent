@@ -1,0 +1,8 @@
+agentName: rvennam-dice-agent
+image: localhost:5001/rvennam-dice-agent:latest
+language: python
+framework: adk
+modelProvider: gemini
+modelName: gemini-2.0-flash
+description: ""
+updatedAt: 2026-01-20T12:19:04.133349-05:00

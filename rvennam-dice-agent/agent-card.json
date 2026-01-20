@@ -1,0 +1,20 @@
+{
+  "name": "rvennam-dice-agent",
+  "description": "A rvennam-dice-agent agent",
+  "url": "http://localhost:8080",
+  "version": "0.0.1",
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "rvennam-dice-agent",
+      "name": "rvennam-dice-agent",
+      "description": "A rvennam-dice-agent agent",
+      "tags": ["rvennam-dice-agent"]
+    }
+  ]
+}
+
